@@ -1,7 +1,7 @@
 ---
 title: Binary Place Value Visualizer
 description: Interactive simulation for understanding positional notation in binary by toggling bits and observing decimal value changes.
-image: /sims/binary-place-value/binary-place-value.png
+image: sims/binary-place-value/binary-place-value.png
 og:image: /sims/binary-place-value/binary-place-value.png
 quality_score: 90
 ---

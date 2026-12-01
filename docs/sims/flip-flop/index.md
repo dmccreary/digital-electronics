@@ -1,7 +1,7 @@
 ---
 title: Flip Flop MicroSim
 description: Interactive simulation demonstrating SR flip-flop behavior using NAND gates, showing how digital memory circuits store binary states.
-image: /sims/flip-flop/flip-flop.png
+image: sims/flip-flop/flip-flop.png
 og:image: /sims/flip-flop/flip-flop.png
 quality_score: 85
 ---

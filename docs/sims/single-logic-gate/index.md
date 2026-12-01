@@ -1,7 +1,7 @@
 ---
 title: Single Logic Gate MicroSim
 description: Interactive simulation displaying one digital logic gate at a time with dropdown selection for AND, OR, NOT, NAND, NOR, XOR, XNOR, and Buffer gates.
-image: /sims/single-logic-gate/single-logic-gate.png
+image: sims/single-logic-gate/single-logic-gate.png
 og:image: /sims/single-logic-gate/single-logic-gate.png
 quality_score: 85
 ---

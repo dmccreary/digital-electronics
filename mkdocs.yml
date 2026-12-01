@@ -130,6 +130,9 @@ theme:
   # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
   # mkdocs-material itself ignores this key (harmless under the old builder).
   variant: classic
+  # overrides/main.html extends base.html's extrahead block to emit
+  # per-page og:image/twitter:image tags from a page's `image:` frontmatter.
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.jpg

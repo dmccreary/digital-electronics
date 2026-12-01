@@ -1,7 +1,7 @@
 ---
 title: Logic Gates MicroSim
 description: Interactive simulation library for drawing and testing digital logic gates including AND, OR, NOT, NAND, NOR, XOR, and XNOR gates.
-image: /sims/logic-gates/logic-gates.png
+image: sims/logic-gates/logic-gates.png
 og:image: /sims/logic-gates/logic-gates.png
 quality_score: 85
 ---

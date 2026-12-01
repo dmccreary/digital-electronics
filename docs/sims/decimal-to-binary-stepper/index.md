@@ -1,7 +1,7 @@
 ---
 title: Decimal to Binary Conversion Stepper
 description: Interactive step-through simulation of the repeated division algorithm for converting decimal numbers to binary.
-image: /sims/decimal-to-binary-stepper/decimal-to-binary-stepper.png
+image: sims/decimal-to-binary-stepper/decimal-to-binary-stepper.png
 og:image: /sims/decimal-to-binary-stepper/decimal-to-binary-stepper.png
 quality_score: 90
 ---
