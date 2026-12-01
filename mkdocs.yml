@@ -6,6 +6,13 @@ site_url: 'https://dmccreary.github.io/digital-electronics'
 repo_url: 'https://github.com/dmccreary/digital-electronics'
 edit_uri: 'blob/main/docs'
 
+# MkDocs-only guard: log a warning when someone previews this book with
+# `mkdocs serve`. Zensical never loads `hooks:` entries, and the hook stays
+# silent on `mkdocs build`, so `mkdocs build --strict` is unaffected. Remove
+# this once MkDocs is retired for this project.
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
 nav:
   - Home: index.md
   - About: about.md
@@ -120,6 +127,9 @@ nav:
 edit_uri: 'blob/main/docs'
 theme:
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material itself ignores this key (harmless under the old builder).
+  variant: classic
   extra_css:
     - styles/custom.css
   logo: img/logo.jpg
